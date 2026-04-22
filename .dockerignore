@@ -6,3 +6,12 @@
 # here, or the image will build without seed data paths being reachable.
 #
 # (Fill in the list below.)
+node_modules
+.env
+.env.example
+.gitattributes
+.git
+.github
+.vscode
+Dockerfile
+.dockerignore
